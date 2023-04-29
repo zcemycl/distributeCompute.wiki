@@ -18,6 +18,7 @@
    /NVIDIA-Nsight-Compute-2021.2/ncu-ui
    ```
    - Import reports. (File -> Open File -> `.ncu-rep`)
+   ![image](https://raw.githubusercontent.com/zcemycl/distributeCompute/main/resources/nsight-compute.png)
 
 ### References
 1. [Profiling GPU code with NSIGHT systems](https://compchemjorge.wordpress.com/2021/01/18/profiling-gpu-code-with-nsight-systems/)
