@@ -1,6 +1,12 @@
 ### Solution
 1. Install Nsight Compute. 
+   - Version: 2021.2.1 -> Download `.run` file -> `chmod +x` -> `./xxx.run`
+   - `sudo echo options nvidia "NVreg_RestrictProfilingToAdminUsers=0" >> /etc/modprobe.d/nvidia.conf`.
 2. Generate binaries for code you want to analyse.
+   ```
+   nvcc -G -o nodiv.out ../src/aj_warp_divergence_extra/nodiv.cu
+   nvcc -G -o div.out ../src/aj_warp_divergence_extra/div.cu
+   ```
 3. Generate reports.
    ```
    /NVIDIA-Nsight-Compute-2021.2/ncu -o profile_test_div -f -k "divergence_code" --target-processes all --section "WarpStateStats" --section "SourceCounters" --launch-count 1 ./div.out
@@ -13,3 +19,4 @@
 
 ### References
 1. [Profiling GPU code with NSIGHT systems](https://compchemjorge.wordpress.com/2021/01/18/profiling-gpu-code-with-nsight-systems/)
+2. [NVIDIA Development Tools Solutions - ERR_NVGPUCTRPERM: Permission issue with Performance Counters](https://developer.nvidia.com/nvidia-development-tools-solutions-err_nvgpuctrperm-permission-issue-performance-counters)
