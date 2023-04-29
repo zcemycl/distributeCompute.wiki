@@ -2,6 +2,7 @@
 1. Install Nsight Compute. 
    - Version: 2021.2.1 -> Download `.run` file -> `chmod +x` -> `./xxx.run`
    - `sudo echo options nvidia "NVreg_RestrictProfilingToAdminUsers=0" >> /etc/modprobe.d/nvidia.conf`.
+   - `sudo reboot`
 2. Generate binaries for code you want to analyse.
    ```
    nvcc -G -o nodiv.out ../src/aj_warp_divergence_extra/nodiv.cu
@@ -16,6 +17,7 @@
    ```
    /NVIDIA-Nsight-Compute-2021.2/ncu-ui
    ```
+   - Import reports. (File -> Open File -> `.ncu-rep`)
 
 ### References
 1. [Profiling GPU code with NSIGHT systems](https://compchemjorge.wordpress.com/2021/01/18/profiling-gpu-code-with-nsight-systems/)
