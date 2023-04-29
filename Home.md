@@ -4,3 +4,4 @@ Welcome to the distributeCompute wiki!
 
 ### Ubuntu
 + [nvprof replacement with Nsight Systems](nvprof_nsys)
++ [Nsight Compute](ncu)
