@@ -23,3 +23,4 @@
 ### References
 1. [Profiling GPU code with NSIGHT systems](https://compchemjorge.wordpress.com/2021/01/18/profiling-gpu-code-with-nsight-systems/)
 2. [NVIDIA Development Tools Solutions - ERR_NVGPUCTRPERM: Permission issue with Performance Counters](https://developer.nvidia.com/nvidia-development-tools-solutions-err_nvgpuctrperm-permission-issue-performance-counters)
+3. [Using Nsight Compute and Nsight Systems](https://www.carlpearson.net/pdf/20200416_nsight.pdf)
