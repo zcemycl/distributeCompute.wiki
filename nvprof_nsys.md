@@ -61,3 +61,4 @@
 4. [Nsight Systems Issue: Unable to configure the collection of CPU IP samples](https://forums.developer.nvidia.com/t/nsight-systems-issue-unable-to-configure-the-collection-of-cpu-ip-samples/193788)
 5. [Unable to change kernel.perf_event_paranoid](https://superuser.com/questions/1404099/unable-to-change-kernel-perf-event-paranoid)
 6. [Transitioning to Nsight Systems from NVIDIA Visual Profiler / nvprof](https://developer.nvidia.com/blog/transitioning-nsight-systems-nvidia-visual-profiler-nvprof/)
+7. [CUDA – Basic Profiling With Nsight Systems](https://gpgpu.io/2020/02/15/cuda-basic-profiling-with-nsight-systems/)
