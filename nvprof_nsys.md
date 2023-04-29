@@ -7,6 +7,7 @@
    ======== Warning: This version of nvprof doesn't support the underlying device, GPU profiling skipped
    ```
    - it does show profiling result and metric result. 
+- Anything greater than gtx 1050 should not use `nvprof`?
 
 ### Solution
 1. Install Nsight systems from [1]. 
